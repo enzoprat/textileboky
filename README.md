@@ -37,9 +37,13 @@ python3 -m http.server 8080
 
 ```
 european-catalog-custom-order/
-  index.html          Structure des pages et des modales
+  index.html          Accueil (hero, segments, comment ca marche)
+  catalogue.html      Catalogue + configurateur produit
+  ecuries.html        Nos ecuries partenaires
+  livraison.html      Estimation des frais de port
+  faq.html            Fichiers de marquage + questions frequentes
   style.css           Design system (premium, sobre, responsive)
-  script.js           Logique : catalogue, configurateur, demande, envoi
+  script.js           Logique partagee : catalogue, configurateur, demande, envoi
   data/
     products.js       Catalogue TopTex (window.CATALOG_PRODUCTS, 81 produits)
     products.json     Meme catalogue au format JSON (import API/JSON)

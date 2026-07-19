@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Textiles personnalisés pour entreprises, équipes et événements</title>
+  <title>Boki Agency - Textiles personnalisés pour entreprises, équipes et événements</title>
   <meta name="description" content="Plateforme de demande de commande textile personnalisée. Choisissez vos articles, ajoutez vos marquages, renseignez tailles et quantités, et envoyez votre demande. Sans paiement en ligne." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,15 +15,15 @@
   <!-- ============================ EN-TETE ============================ -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a class="brand" href="#accueil">
+      <a class="brand" href="index.html">
         <img class="brand-logo" src="assets/logo-boki-agency.jpg" alt="Boki Agency" />
       </a>
       <nav class="main-nav" aria-label="Navigation principale">
-        <a href="#catalogue">Catalogue</a>
-        <a href="#ecuries">Nos écuries</a>
-        <a href="#livraison">Livraison</a>
-        <a href="#process">Comment ça marche</a>
-        <a href="#faq">FAQ</a>
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="ecuries.html">Nos écuries</a>
+        <a href="livraison.html">Livraison</a>
+        <a href="faq.html">FAQ</a>
       </nav>
       <button class="btn btn-ghost btn-request" id="openRequestBtn" type="button">
         <span class="btn-request-label">Ma demande</span>
@@ -41,13 +41,13 @@
     <nav class="mobile-nav-panel" aria-label="Navigation mobile">
       <div class="mobile-nav-head">
         <span class="mobile-nav-title">Menu</span>
-        <button class="mobile-nav-close" id="navClose" type="button" aria-label="Fermer le menu">&times;</button>
+        <button class="mobile-nav-close" id="navClose" type="button" aria-label="Fermer le menu" data-nav-close>&times;</button>
       </div>
-      <a href="#catalogue" data-nav-close>Catalogue</a>
-      <a href="#ecuries" data-nav-close>Nos écuries</a>
-      <a href="#livraison" data-nav-close>Livraison</a>
-      <a href="#process" data-nav-close>Comment ça marche</a>
-      <a href="#faq" data-nav-close>FAQ</a>
+      <a href="index.html" data-nav-close aria-current="page">Accueil</a>
+      <a href="catalogue.html" data-nav-close>Catalogue</a>
+      <a href="ecuries.html" data-nav-close>Nos écuries</a>
+      <a href="livraison.html" data-nav-close>Livraison</a>
+      <a href="faq.html" data-nav-close>FAQ</a>
       <button class="btn btn-primary btn-block mobile-nav-cta" id="mobileRequestBtn" type="button">
         Ma demande <span class="request-count" id="mobileRequestCount">0</span>
       </button>
@@ -63,8 +63,8 @@
           <h1>Textiles personnalisés pour entreprises, équipes et événements</h1>
           <p class="lead">Choisissez vos articles, ajoutez vos marquages, sélectionnez les tailles et envoyez votre demande en quelques minutes.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#catalogue">Voir le catalogue</a>
-            <a class="btn btn-outline" href="#catalogue" id="createRequestCta">Créer une demande</a>
+            <a class="btn btn-primary" href="catalogue.html">Voir le catalogue</a>
+            <a class="btn btn-outline" href="catalogue.html">Créer une demande</a>
           </div>
           <ul class="reassurance">
             <li>Sans paiement en ligne</li>
@@ -88,25 +88,25 @@
         <h2 class="section-title">À qui s'adresse la plateforme</h2>
         <p class="section-sub">Des tenues personnalisées pour chaque univers, commandées en ligne.</p>
         <div class="segment-grid">
-          <a class="segment-card" href="#ecuries">
+          <a class="segment-card" href="ecuries.html">
             <span class="segment-icon" aria-hidden="true">EC</span>
             <h3>Écuries</h3>
             <p>Tenues d'écurie, vestes et polos brodés aux couleurs de votre structure équestre.</p>
             <span class="segment-link">Voir nos écuries</span>
           </a>
-          <a class="segment-card" href="#catalogue">
+          <a class="segment-card" href="catalogue.html">
             <span class="segment-icon" aria-hidden="true">AR</span>
             <h3>Artisans</h3>
             <p>Vêtements de travail résistants et floqués au nom de votre atelier.</p>
             <span class="segment-link">Voir le catalogue</span>
           </a>
-          <a class="segment-card" href="#catalogue">
+          <a class="segment-card" href="catalogue.html">
             <span class="segment-icon" aria-hidden="true">EN</span>
             <h3>Entreprises</h3>
             <p>Uniformes et textiles corporate, logo brodé et charte respectée.</p>
             <span class="segment-link">Voir le catalogue</span>
           </a>
-          <a class="segment-card" href="#catalogue">
+          <a class="segment-card" href="catalogue.html">
             <span class="segment-icon" aria-hidden="true">CL</span>
             <h3>Clubs &amp; associations</h3>
             <p>Sweats, casquettes et bonnets à l'effigie de votre club ou événement.</p>
@@ -127,145 +127,8 @@
           <li class="step-card"><span class="step-num">3</span><h3>Renseignez les tailles et quantités</h3><p>Indiquez le détail taille par taille pour une demande précise et exploitable.</p></li>
           <li class="step-card"><span class="step-num">4</span><h3>Envoyez votre demande pour validation</h3><p>Notre équipe vérifie la faisabilité et vous transmet un devis ou une validation.</p></li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ============================ CATALOGUE ============================ -->
-    <section class="catalog" id="catalogue">
-      <div class="container">
-        <div class="catalog-head">
-          <div>
-            <h2 class="section-title">Catalogue</h2>
-            <p class="section-sub">Articles issus du catalogue TopTex, prêts à personnaliser.</p>
-          </div>
-          <div class="catalog-search">
-            <input type="search" id="searchInput" placeholder="Rechercher par nom, référence ou marque" aria-label="Rechercher un produit" />
-          </div>
-        </div>
-
-        <div class="ecurie-banner" id="ecurieBanner" hidden>
-          <span>Sélection : <strong id="ecurieBannerName"></strong></span>
-          <button class="btn btn-ghost btn-sm" id="ecurieClear" type="button">Voir tout le catalogue</button>
-        </div>
-
-        <!-- Selecteur de type de produit (mobile) -->
-        <label class="category-select-wrap">
-          <span class="category-select-label">Type de produit</span>
-          <select id="categorySelect" aria-label="Type de produit"></select>
-        </label>
-
-        <!-- Puces de categorie (desktop) -->
-        <div class="filters" id="categoryFilters" role="tablist" aria-label="Catégories"></div>
-
-        <div class="toolbar">
-          <div class="toolbar-group">
-            <label>Marque
-              <select id="brandFilter"><option value="">Toutes</option></select>
-            </label>
-            <label>Couleur
-              <select id="colorFilter"><option value="">Toutes</option></select>
-            </label>
-            <label>Genre
-              <select id="genderFilter">
-                <option value="">Tous</option>
-                <option value="Homme">Homme</option>
-                <option value="Femme">Femme</option>
-                <option value="Unisexe">Unisexe</option>
-                <option value="Enfant">Enfant</option>
-              </select>
-            </label>
-          </div>
-          <div class="toolbar-group">
-            <label>Trier
-              <select id="sortSelect">
-                <option value="popularity">Pertinence</option>
-                <option value="price-asc">Prix croissant</option>
-                <option value="price-desc">Prix décroissant</option>
-                <option value="name-asc">Nom A-Z</option>
-                <option value="ref-asc">Référence</option>
-              </select>
-            </label>
-            <button class="btn btn-ghost btn-sm" id="resetFilters" type="button">Réinitialiser</button>
-          </div>
-        </div>
-
-        <p class="results-count" id="resultsCount"></p>
-        <div class="product-grid" id="productGrid"></div>
-        <div class="load-more-wrap">
-          <button class="btn btn-outline" id="loadMoreBtn" type="button" hidden>Afficher plus de produits</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ NOS ECURIES ============================ -->
-    <section class="ecuries" id="ecuries">
-      <div class="container">
-        <h2 class="section-title">Nos écuries partenaires</h2>
-        <p class="section-sub">Chaque écurie retrouve sa sélection de produits et commande en ligne en un clic.</p>
-        <div class="ecurie-grid" id="ecuriesGrid"></div>
-      </div>
-    </section>
-
-    <!-- ============================ LIVRAISON ============================ -->
-    <section class="shipping" id="livraison">
-      <div class="container">
-        <h2 class="section-title">Livraison</h2>
-        <p class="section-sub">Nos envois partent de Bordeaux. Estimez les frais de port vers votre ville.</p>
-        <div class="shipping-inner">
-          <form class="shipping-form" id="shippingForm">
-            <div class="shipping-origin">
-              <span class="ss-label">Départ</span>
-              <strong>Bordeaux (33)</strong>
-            </div>
-            <label>Ville de livraison
-              <input type="text" id="shipCity" list="shipCityList" placeholder="Ex : Toulouse" autocomplete="off" />
-              <datalist id="shipCityList"></datalist>
-            </label>
-            <label>Nombre d'articles
-              <input type="number" id="shipQty" min="1" step="1" value="20" />
-            </label>
-            <button class="btn btn-primary" type="submit">Estimer la livraison</button>
-          </form>
-          <div class="shipping-result" id="shippingResult" hidden>
-            <div class="sr-row"><span>Destination</span><strong id="srDest">-</strong></div>
-            <div class="sr-row"><span>Distance depuis Bordeaux</span><strong id="srDist">-</strong></div>
-            <div class="sr-row"><span>Délai estimé</span><strong id="srDelay">-</strong></div>
-            <div class="sr-row sr-total"><span>Frais de port estimés</span><strong id="srCost">-</strong></div>
-            <p class="field-note">Estimation indicative. Le montant exact est confirmé dans le devis, après validation de la demande.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ AIDE ============================ -->
-    <section class="help" id="aide">
-      <div class="container help-inner">
-        <div>
-          <h2 class="section-title">Vos fichiers de marquage</h2>
-          <p class="help-text">Vous pouvez joindre vos logos, textes ou fichiers de marquage. Notre équipe vérifie la faisabilité et vous envoie une validation avant production.</p>
-          <ul class="help-list">
-            <li>Formats acceptés : PNG, JPG, SVG, PDF, AI, EPS</li>
-            <li>Les fichiers vectoriels sont recommandés pour la broderie et l'impression</li>
-            <li>Un BAT peut être transmis avant lancement de la production</li>
-          </ul>
-        </div>
-        <div class="help-aside">
-          <h3>Le bon vocabulaire</h3>
-          <p>Ce site génère une <strong>demande</strong> et un <strong>devis</strong>. Aucun paiement n'est demandé en ligne. La <strong>validation</strong> et le <strong>BAT</strong> précèdent toujours la <strong>production</strong>.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ FAQ ============================ -->
-    <section class="faq" id="faq">
-      <div class="container">
-        <h2 class="section-title">Questions fréquentes</h2>
-        <div class="faq-list" id="faqList">
-          <details class="faq-item"><summary>Est-ce que je paie en ligne ?</summary><p>Non, le site permet d'envoyer une demande. Un devis ou une validation vous est transmis avant production.</p></details>
-          <details class="faq-item"><summary>Puis-je ajouter plusieurs marquages ?</summary><p>Oui, vous pouvez ajouter plusieurs zones de marquage sur un même article.</p></details>
-          <details class="faq-item"><summary>Quels fichiers puis-je envoyer ?</summary><p>PNG, JPG, SVG, PDF, AI ou EPS.</p></details>
-          <details class="faq-item"><summary>La prévisualisation est-elle définitive ?</summary><p>Non, elle est indicative. Un BAT peut être envoyé avant production.</p></details>
-          <details class="faq-item"><summary>Puis-je commander plusieurs tailles ?</summary><p>Oui, vous pouvez renseigner les quantites taille par taille.</p></details>
+        <div class="hero-actions" style="justify-content:center;margin-top:32px">
+          <a class="btn btn-primary" href="catalogue.html">Commencer ma demande</a>
         </div>
       </div>
     </section>
@@ -282,88 +145,6 @@
     </div>
   </footer>
 
-  <!-- ===================== CONFIGURATEUR PRODUIT ===================== -->
-  <div class="modal" id="configModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Configurer le produit">
-    <div class="modal-backdrop" data-close="config"></div>
-    <div class="modal-panel config-panel">
-      <button class="modal-close" type="button" data-close="config" aria-label="Fermer">&times;</button>
-
-      <div class="config-progress" id="configProgress">
-        <div class="cp-step" data-step="1"><span>1</span>Article</div>
-        <div class="cp-step" data-step="2"><span>2</span>Couleur</div>
-        <div class="cp-step" data-step="3"><span>3</span>Tailles</div>
-        <div class="cp-step" data-step="4"><span>4</span>Marquage</div>
-        <div class="cp-step" data-step="5"><span>5</span>Récap</div>
-        <div class="cp-bar"><span id="cpBarFill"></span></div>
-      </div>
-
-      <div class="config-body" id="configBody">
-        <!-- Colonne apercu / mockup -->
-        <aside class="config-preview">
-          <div class="preview-stage" id="previewStage">
-            <img id="previewImage" alt="Aperçu produit" />
-            <div class="preview-overlays" id="previewOverlays"></div>
-          </div>
-          <div class="preview-views" id="previewViews"></div>
-          <p class="preview-warn">Cette prévisualisation est indicative. Un BAT sera validé avant production.</p>
-        </aside>
-
-        <!-- Colonne etapes -->
-        <div class="config-steps">
-          <!-- Etape 1 : Article -->
-          <section class="cstep" data-step="1">
-            <div class="cstep-head"><h2 id="cfgName">Produit</h2></div>
-            <div class="prod-meta" id="cfgMeta"></div>
-            <p class="prod-desc" id="cfgDesc"></p>
-            <dl class="spec-list" id="cfgSpecs"></dl>
-            <a class="source-link" id="cfgSource" href="#" target="_blank" rel="noopener">Voir la source produit</a>
-          </section>
-
-          <!-- Etape 2 : Couleur -->
-          <section class="cstep" data-step="2" hidden>
-            <div class="cstep-head"><h2>Couleur du textile</h2><p>Choisissez la couleur de l'article.</p></div>
-            <div class="swatches" id="colorSwatches"></div>
-            <p class="field-note">Couleur sélectionnée : <strong id="selectedColorLabel"></strong></p>
-          </section>
-
-          <!-- Etape 3 : Tailles et quantites -->
-          <section class="cstep" data-step="3" hidden>
-            <div class="cstep-head"><h2>Tailles et quantités</h2><p>Indiquez la quantité pour chaque taille.</p></div>
-            <div class="size-matrix" id="sizeMatrix"></div>
-            <div class="size-summary">
-              <div><span class="ss-label">Quantité totale</span><strong id="totalQty">0</strong></div>
-              <div><span class="ss-label">Prix indicatif unitaire</span><strong id="unitPrice">-</strong></div>
-              <div><span class="ss-label">Sous-total indicatif</span><strong id="subTotal">-</strong></div>
-            </div>
-            <p class="field-note">Le prix final peut varier selon le type de marquage, les quantités et la faisabilité technique.</p>
-          </section>
-
-          <!-- Etape 4 : Marquage -->
-          <section class="cstep" data-step="4" hidden>
-            <div class="cstep-head"><h2>Marquage</h2><p>Ajoutez une ou plusieurs zones de personnalisation.</p></div>
-            <div class="markings" id="markingsList"></div>
-            <button class="btn btn-outline btn-block" type="button" id="addMarkingBtn">Ajouter un autre marquage</button>
-            <p class="field-note">Ajoutez votre logo, visuel ou texte à broder ou floquer. Les fichiers vectoriels sont recommandés pour un rendu propre.</p>
-          </section>
-
-          <!-- Etape 5 : Recapitulatif -->
-          <section class="cstep" data-step="5" hidden>
-            <div class="cstep-head"><h2>Récapitulatif de l'article</h2><p>Vérifiez avant d'ajouter à votre demande.</p></div>
-            <div class="cfg-recap" id="cfgRecap"></div>
-          </section>
-        </div>
-      </div>
-
-      <div class="config-footer">
-        <button class="btn btn-ghost" type="button" id="cfgPrev">Précédent</button>
-        <div class="config-footer-right">
-          <button class="btn btn-primary" type="button" id="cfgNext">Suivant</button>
-          <button class="btn btn-primary" type="button" id="cfgAdd" hidden>Ajouter à ma demande</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- ========================= MA DEMANDE ========================= -->
   <div class="drawer" id="requestDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Ma demande">
     <div class="drawer-backdrop" data-close="request"></div>
@@ -376,7 +157,7 @@
       <div class="drawer-foot">
         <div class="drawer-actions">
           <button class="btn btn-ghost btn-sm" id="clearRequest" type="button">Vider la demande</button>
-          <button class="btn btn-ghost btn-sm" data-close="request" type="button">Continuer le catalogue</button>
+          <a class="btn btn-ghost btn-sm" href="catalogue.html">Continuer le catalogue</a>
         </div>
         <button class="btn btn-primary btn-block" id="toFormBtn" type="button">Envoyer ma demande</button>
       </div>

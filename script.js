@@ -170,7 +170,14 @@
     $("#resetFilters").addEventListener("click", resetFilters);
     $("#loadMoreBtn").addEventListener("click", function () { state.page++; renderCatalog(); });
 
-    applyFilters();
+    // Selection d'ecurie transmise par l'URL (?ecurie=INDEX) depuis ecuries.html
+    var params = new URLSearchParams(location.search);
+    var ec = params.get("ecurie");
+    if (ec !== null && ECURIES[parseInt(ec, 10)]) {
+      showEcurie(ECURIES[parseInt(ec, 10)]);
+    } else {
+      applyFilters();
+    }
   }
 
   function debounce(fn, ms) { var t; return function () { var a = arguments, c = this; clearTimeout(t); t = setTimeout(function () { fn.apply(c, a); }, ms); }; }
@@ -972,9 +979,9 @@
     initMobileNav();
 
     $("#openRequestBtn").addEventListener("click", function () { renderRequest(); openModal("request"); });
-    $("#cfgPrev").addEventListener("click", prevStep);
-    $("#cfgNext").addEventListener("click", nextStep);
-    $("#cfgAdd").addEventListener("click", addConfigToRequest);
+    if ($("#cfgPrev")) $("#cfgPrev").addEventListener("click", prevStep);
+    if ($("#cfgNext")) $("#cfgNext").addEventListener("click", nextStep);
+    if ($("#cfgAdd")) $("#cfgAdd").addEventListener("click", addConfigToRequest);
     $("#clearRequest").addEventListener("click", clearRequest);
     $("#toFormBtn").addEventListener("click", function () { closeModal("request"); openModal("form"); });
     $("#requestForm").addEventListener("submit", submitForm);
@@ -1019,7 +1026,10 @@
     grid.addEventListener("click", function (ev) {
       var btn = ev.target.closest("[data-ecurie]");
       if (!btn) return;
-      showEcurie(ECURIES[parseInt(btn.dataset.ecurie, 10)]);
+      var i = parseInt(btn.dataset.ecurie, 10);
+      // Le catalogue est sur une autre page : on y navigue avec la selection.
+      if (!$("#productGrid")) { location.href = "catalogue.html?ecurie=" + i; return; }
+      showEcurie(ECURIES[i]);
     });
     var clear = $("#ecurieClear");
     if (clear) clear.addEventListener("click", resetFilters);
@@ -1105,20 +1115,18 @@
   /* ============================ INIT ============================ */
   async function init() {
     state.products = await loadProducts();
-    if (!state.products.length) {
-      $("#productGrid").innerHTML = '<div class="empty-state">Aucun produit chargé. Vérifiez data/products.js.</div>';
-    }
     loadRequest();
     bindModals();
-    initCatalog();
+    if ($("#productGrid")) {
+      if (!state.products.length) {
+        $("#productGrid").innerHTML = '<div class="empty-state">Aucun produit chargé. Vérifiez data/products.js.</div>';
+      }
+      initCatalog();
+    }
     initEcuries();
     initShipping();
     renderRequest();
     updateRequestCount();
-
-    $("#createRequestCta").addEventListener("click", function (e) {
-      // simple ancre vers le catalogue, deja gere par le href
-    });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

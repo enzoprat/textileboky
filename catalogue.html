@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalogue - Boki Agency</title>
+  <meta name="description" content="Parcourez le catalogue textile TopTex, filtrez par type de produit, marque, couleur et genre, puis personnalisez vos articles. Sans paiement en ligne." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================ EN-TETE ============================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo-boki-agency.jpg" alt="Boki Agency" />
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="catalogue.html" aria-current="page">Catalogue</a>
+        <a href="ecuries.html">Nos écuries</a>
+        <a href="livraison.html">Livraison</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <button class="btn btn-ghost btn-request" id="openRequestBtn" type="button">
+        <span class="btn-request-label">Ma demande</span>
+        <span class="request-count" id="requestCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== MENU MOBILE ===================== -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-backdrop" data-nav-close></div>
+    <nav class="mobile-nav-panel" aria-label="Navigation mobile">
+      <div class="mobile-nav-head">
+        <span class="mobile-nav-title">Menu</span>
+        <button class="mobile-nav-close" id="navClose" type="button" aria-label="Fermer le menu" data-nav-close>&times;</button>
+      </div>
+      <a href="index.html" data-nav-close>Accueil</a>
+      <a href="catalogue.html" data-nav-close aria-current="page">Catalogue</a>
+      <a href="ecuries.html" data-nav-close>Nos écuries</a>
+      <a href="livraison.html" data-nav-close>Livraison</a>
+      <a href="faq.html" data-nav-close>FAQ</a>
+      <button class="btn btn-primary btn-block mobile-nav-cta" id="mobileRequestBtn" type="button">
+        Ma demande <span class="request-count" id="mobileRequestCount">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- ============================ CATALOGUE ============================ -->
+    <section class="catalog" id="catalogue">
+      <div class="container">
+        <div class="catalog-head">
+          <div>
+            <h1 class="section-title">Catalogue</h1>
+            <p class="section-sub">Articles issus du catalogue TopTex, prêts à personnaliser.</p>
+          </div>
+          <div class="catalog-search">
+            <input type="search" id="searchInput" placeholder="Rechercher par nom, référence ou marque" aria-label="Rechercher un produit" />
+          </div>
+        </div>
+
+        <div class="ecurie-banner" id="ecurieBanner" hidden>
+          <span>Sélection : <strong id="ecurieBannerName"></strong></span>
+          <button class="btn btn-ghost btn-sm" id="ecurieClear" type="button">Voir tout le catalogue</button>
+        </div>
+
+        <!-- Selecteur de type de produit (mobile) -->
+        <label class="category-select-wrap">
+          <span class="category-select-label">Type de produit</span>
+          <select id="categorySelect" aria-label="Type de produit"></select>
+        </label>
+
+        <!-- Puces de categorie (desktop) -->
+        <div class="filters" id="categoryFilters" role="tablist" aria-label="Catégories"></div>
+
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <label>Marque
+              <select id="brandFilter"><option value="">Toutes</option></select>
+            </label>
+            <label>Couleur
+              <select id="colorFilter"><option value="">Toutes</option></select>
+            </label>
+            <label>Genre
+              <select id="genderFilter">
+                <option value="">Tous</option>
+                <option value="Homme">Homme</option>
+                <option value="Femme">Femme</option>
+                <option value="Unisexe">Unisexe</option>
+                <option value="Enfant">Enfant</option>
+              </select>
+            </label>
+          </div>
+          <div class="toolbar-group">
+            <label>Trier
+              <select id="sortSelect">
+                <option value="popularity">Pertinence</option>
+                <option value="price-asc">Prix croissant</option>
+                <option value="price-desc">Prix décroissant</option>
+                <option value="name-asc">Nom A-Z</option>
+                <option value="ref-asc">Référence</option>
+              </select>
+            </label>
+            <button class="btn btn-ghost btn-sm" id="resetFilters" type="button">Réinitialiser</button>
+          </div>
+        </div>
+
+        <p class="results-count" id="resultsCount"></p>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="load-more-wrap">
+          <button class="btn btn-outline" id="loadMoreBtn" type="button" hidden>Afficher plus de produits</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ PIED DE PAGE ============================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <img class="footer-logo" src="assets/logo-boki-agency.jpg" alt="Boki Agency" />
+        <p class="footer-note">Plateforme de demande de commande textile personnalisée. Sans paiement en ligne.</p>
+      </div>
+      <p class="footer-legal">Prix indicatifs. Le prix final est confirmé après validation de la demande.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== CONFIGURATEUR PRODUIT ===================== -->
+  <div class="modal" id="configModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Configurer le produit">
+    <div class="modal-backdrop" data-close="config"></div>
+    <div class="modal-panel config-panel">
+      <button class="modal-close" type="button" data-close="config" aria-label="Fermer">&times;</button>
+
+      <div class="config-progress" id="configProgress">
+        <div class="cp-step" data-step="1"><span>1</span>Article</div>
+        <div class="cp-step" data-step="2"><span>2</span>Couleur</div>
+        <div class="cp-step" data-step="3"><span>3</span>Tailles</div>
+        <div class="cp-step" data-step="4"><span>4</span>Marquage</div>
+        <div class="cp-step" data-step="5"><span>5</span>Récap</div>
+        <div class="cp-bar"><span id="cpBarFill"></span></div>
+      </div>
+
+      <div class="config-body" id="configBody">
+        <!-- Colonne apercu / mockup -->
+        <aside class="config-preview">
+          <div class="preview-stage" id="previewStage">
+            <img id="previewImage" alt="Aperçu produit" />
+            <div class="preview-overlays" id="previewOverlays"></div>
+          </div>
+          <div class="preview-views" id="previewViews"></div>
+          <p class="preview-warn">Cette prévisualisation est indicative. Un BAT sera validé avant production.</p>
+        </aside>
+
+        <!-- Colonne etapes -->
+        <div class="config-steps">
+          <!-- Etape 1 : Article -->
+          <section class="cstep" data-step="1">
+            <div class="cstep-head"><h2 id="cfgName">Produit</h2></div>
+            <div class="prod-meta" id="cfgMeta"></div>
+            <p class="prod-desc" id="cfgDesc"></p>
+            <dl class="spec-list" id="cfgSpecs"></dl>
+            <a class="source-link" id="cfgSource" href="#" target="_blank" rel="noopener">Voir la source produit</a>
+          </section>
+
+          <!-- Etape 2 : Couleur -->
+          <section class="cstep" data-step="2" hidden>
+            <div class="cstep-head"><h2>Couleur du textile</h2><p>Choisissez la couleur de l'article.</p></div>
+            <div class="swatches" id="colorSwatches"></div>
+            <p class="field-note">Couleur sélectionnée : <strong id="selectedColorLabel"></strong></p>
+          </section>
+
+          <!-- Etape 3 : Tailles et quantites -->
+          <section class="cstep" data-step="3" hidden>
+            <div class="cstep-head"><h2>Tailles et quantités</h2><p>Indiquez la quantité pour chaque taille.</p></div>
+            <div class="size-matrix" id="sizeMatrix"></div>
+            <div class="size-summary">
+              <div><span class="ss-label">Quantité totale</span><strong id="totalQty">0</strong></div>
+              <div><span class="ss-label">Prix indicatif unitaire</span><strong id="unitPrice">-</strong></div>
+              <div><span class="ss-label">Sous-total indicatif</span><strong id="subTotal">-</strong></div>
+            </div>
+            <p class="field-note">Le prix final peut varier selon le type de marquage, les quantités et la faisabilité technique.</p>
+          </section>
+
+          <!-- Etape 4 : Marquage -->
+          <section class="cstep" data-step="4" hidden>
+            <div class="cstep-head"><h2>Marquage</h2><p>Ajoutez une ou plusieurs zones de personnalisation.</p></div>
+            <div class="markings" id="markingsList"></div>
+            <button class="btn btn-outline btn-block" type="button" id="addMarkingBtn">Ajouter un autre marquage</button>
+            <p class="field-note">Ajoutez votre logo, visuel ou texte à broder ou floquer. Les fichiers vectoriels sont recommandés pour un rendu propre.</p>
+          </section>
+
+          <!-- Etape 5 : Recapitulatif -->
+          <section class="cstep" data-step="5" hidden>
+            <div class="cstep-head"><h2>Récapitulatif de l'article</h2><p>Vérifiez avant d'ajouter à votre demande.</p></div>
+            <div class="cfg-recap" id="cfgRecap"></div>
+          </section>
+        </div>
+      </div>
+
+      <div class="config-footer">
+        <button class="btn btn-ghost" type="button" id="cfgPrev">Précédent</button>
+        <div class="config-footer-right">
+          <button class="btn btn-primary" type="button" id="cfgNext">Suivant</button>
+          <button class="btn btn-primary" type="button" id="cfgAdd" hidden>Ajouter à ma demande</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= MA DEMANDE ========================= -->
+  <div class="drawer" id="requestDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Ma demande">
+    <div class="drawer-backdrop" data-close="request"></div>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <h2>Ma demande</h2>
+        <button class="modal-close" type="button" data-close="request" aria-label="Fermer">&times;</button>
+      </div>
+      <div class="drawer-body" id="requestItems"></div>
+      <div class="drawer-foot">
+        <div class="drawer-actions">
+          <button class="btn btn-ghost btn-sm" id="clearRequest" type="button">Vider la demande</button>
+          <button class="btn btn-ghost btn-sm" data-close="request" type="button">Continuer le catalogue</button>
+        </div>
+        <button class="btn btn-primary btn-block" id="toFormBtn" type="button">Envoyer ma demande</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ====================== FORMULAIRE FINAL ====================== -->
+  <div class="modal" id="formModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Envoyer ma demande">
+    <div class="modal-backdrop" data-close="form"></div>
+    <div class="modal-panel form-panel">
+      <button class="modal-close" type="button" data-close="form" aria-label="Fermer">&times;</button>
+      <h2>Envoyer ma demande</h2>
+      <p class="form-intro">Renseignez vos coordonnées. Notre équipe vous transmettra un devis ou une validation avant production.</p>
+      <form id="requestForm" novalidate>
+        <div class="form-grid">
+          <label class="req">Prénom<input name="firstName" type="text" required /></label>
+          <label class="req">Nom<input name="lastName" type="text" required /></label>
+          <label class="req">Entreprise<input name="company" type="text" required /></label>
+          <label class="req">Email<input name="email" type="email" required /></label>
+          <label class="req">Téléphone<input name="phone" type="tel" required /></label>
+          <label>Date souhaitée<input name="date" type="date" /></label>
+          <label class="full">Adresse de livraison<input name="address" type="text" /></label>
+          <label>Ville<input name="city" type="text" /></label>
+          <label>Code postal<input name="zip" type="text" /></label>
+          <label class="full">Message complémentaire<textarea name="message" rows="3"></textarea></label>
+        </div>
+        <label class="checkbox">
+          <input type="checkbox" name="consent" required />
+          <span>Je comprends que cette demande ne constitue pas un paiement et qu'un devis ou une validation me sera transmis avant production.</span>
+        </label>
+        <div class="form-actions">
+          <button class="btn btn-primary btn-lg" type="submit">Envoyer ma demande</button>
+        </div>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== RECAP APRES ENVOI ===================== -->
+  <div class="modal" id="summaryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Recapitulatif de la demande">
+    <div class="modal-backdrop" data-close="summary"></div>
+    <div class="modal-panel summary-panel">
+      <button class="modal-close" type="button" data-close="summary" aria-label="Fermer">&times;</button>
+      <h2>Votre demande est prête</h2>
+      <p class="summary-note" id="summaryNote"></p>
+      <div class="summary-actions">
+        <button class="btn btn-outline btn-sm" id="copySummary" type="button">Copier le résumé</button>
+        <button class="btn btn-outline btn-sm" id="downloadJson" type="button">Télécharger JSON</button>
+        <button class="btn btn-outline btn-sm" id="downloadTxt" type="button">Télécharger TXT</button>
+      </div>
+      <pre class="summary-pre" id="summaryPre"></pre>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <!-- Donnees produits puis logique applicative -->
+  <script src="data/products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

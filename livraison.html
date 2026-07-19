@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Livraison - Boki Agency</title>
+  <meta name="description" content="Estimez les frais de port de votre commande textile au départ de Bordeaux. Estimation indicative, confirmée dans le devis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================ EN-TETE ============================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo-boki-agency.jpg" alt="Boki Agency" />
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="ecuries.html">Nos écuries</a>
+        <a href="livraison.html" aria-current="page">Livraison</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <button class="btn btn-ghost btn-request" id="openRequestBtn" type="button">
+        <span class="btn-request-label">Ma demande</span>
+        <span class="request-count" id="requestCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== MENU MOBILE ===================== -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-backdrop" data-nav-close></div>
+    <nav class="mobile-nav-panel" aria-label="Navigation mobile">
+      <div class="mobile-nav-head">
+        <span class="mobile-nav-title">Menu</span>
+        <button class="mobile-nav-close" id="navClose" type="button" aria-label="Fermer le menu" data-nav-close>&times;</button>
+      </div>
+      <a href="index.html" data-nav-close>Accueil</a>
+      <a href="catalogue.html" data-nav-close>Catalogue</a>
+      <a href="ecuries.html" data-nav-close>Nos écuries</a>
+      <a href="livraison.html" data-nav-close aria-current="page">Livraison</a>
+      <a href="faq.html" data-nav-close>FAQ</a>
+      <button class="btn btn-primary btn-block mobile-nav-cta" id="mobileRequestBtn" type="button">
+        Ma demande <span class="request-count" id="mobileRequestCount">0</span>
+      </button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- ============================ LIVRAISON ============================ -->
+    <section class="shipping" id="livraison">
+      <div class="container">
+        <h1 class="section-title">Livraison</h1>
+        <p class="section-sub">Nos envois partent de Bordeaux. Estimez les frais de port vers votre ville.</p>
+        <div class="shipping-inner">
+          <form class="shipping-form" id="shippingForm">
+            <div class="shipping-origin">
+              <span class="ss-label">Départ</span>
+              <strong>Bordeaux (33)</strong>
+            </div>
+            <label>Ville de livraison
+              <input type="text" id="shipCity" list="shipCityList" placeholder="Ex : Toulouse" autocomplete="off" />
+              <datalist id="shipCityList"></datalist>
+            </label>
+            <label>Nombre d'articles
+              <input type="number" id="shipQty" min="1" step="1" value="20" />
+            </label>
+            <button class="btn btn-primary" type="submit">Estimer la livraison</button>
+          </form>
+          <div class="shipping-result" id="shippingResult" hidden>
+            <div class="sr-row"><span>Destination</span><strong id="srDest">-</strong></div>
+            <div class="sr-row"><span>Distance depuis Bordeaux</span><strong id="srDist">-</strong></div>
+            <div class="sr-row"><span>Délai estimé</span><strong id="srDelay">-</strong></div>
+            <div class="sr-row sr-total"><span>Frais de port estimés</span><strong id="srCost">-</strong></div>
+            <p class="field-note">Estimation indicative. Le montant exact est confirmé dans le devis, après validation de la demande.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ PIED DE PAGE ============================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <img class="footer-logo" src="assets/logo-boki-agency.jpg" alt="Boki Agency" />
+        <p class="footer-note">Plateforme de demande de commande textile personnalisée. Sans paiement en ligne.</p>
+      </div>
+      <p class="footer-legal">Prix indicatifs. Le prix final est confirmé après validation de la demande.</p>
+    </div>
+  </footer>
+
+  <!-- ========================= MA DEMANDE ========================= -->
+  <div class="drawer" id="requestDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Ma demande">
+    <div class="drawer-backdrop" data-close="request"></div>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <h2>Ma demande</h2>
+        <button class="modal-close" type="button" data-close="request" aria-label="Fermer">&times;</button>
+      </div>
+      <div class="drawer-body" id="requestItems"></div>
+      <div class="drawer-foot">
+        <div class="drawer-actions">
+          <button class="btn btn-ghost btn-sm" id="clearRequest" type="button">Vider la demande</button>
+          <a class="btn btn-ghost btn-sm" href="catalogue.html">Continuer le catalogue</a>
+        </div>
+        <button class="btn btn-primary btn-block" id="toFormBtn" type="button">Envoyer ma demande</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ====================== FORMULAIRE FINAL ====================== -->
+  <div class="modal" id="formModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Envoyer ma demande">
+    <div class="modal-backdrop" data-close="form"></div>
+    <div class="modal-panel form-panel">
+      <button class="modal-close" type="button" data-close="form" aria-label="Fermer">&times;</button>
+      <h2>Envoyer ma demande</h2>
+      <p class="form-intro">Renseignez vos coordonnées. Notre équipe vous transmettra un devis ou une validation avant production.</p>
+      <form id="requestForm" novalidate>
+        <div class="form-grid">
+          <label class="req">Prénom<input name="firstName" type="text" required /></label>
+          <label class="req">Nom<input name="lastName" type="text" required /></label>
+          <label class="req">Entreprise<input name="company" type="text" required /></label>
+          <label class="req">Email<input name="email" type="email" required /></label>
+          <label class="req">Téléphone<input name="phone" type="tel" required /></label>
+          <label>Date souhaitée<input name="date" type="date" /></label>
+          <label class="full">Adresse de livraison<input name="address" type="text" /></label>
+          <label>Ville<input name="city" type="text" /></label>
+          <label>Code postal<input name="zip" type="text" /></label>
+          <label class="full">Message complémentaire<textarea name="message" rows="3"></textarea></label>
+        </div>
+        <label class="checkbox">
+          <input type="checkbox" name="consent" required />
+          <span>Je comprends que cette demande ne constitue pas un paiement et qu'un devis ou une validation me sera transmis avant production.</span>
+        </label>
+        <div class="form-actions">
+          <button class="btn btn-primary btn-lg" type="submit">Envoyer ma demande</button>
+        </div>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== RECAP APRES ENVOI ===================== -->
+  <div class="modal" id="summaryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Recapitulatif de la demande">
+    <div class="modal-backdrop" data-close="summary"></div>
+    <div class="modal-panel summary-panel">
+      <button class="modal-close" type="button" data-close="summary" aria-label="Fermer">&times;</button>
+      <h2>Votre demande est prête</h2>
+      <p class="summary-note" id="summaryNote"></p>
+      <div class="summary-actions">
+        <button class="btn btn-outline btn-sm" id="copySummary" type="button">Copier le résumé</button>
+        <button class="btn btn-outline btn-sm" id="downloadJson" type="button">Télécharger JSON</button>
+        <button class="btn btn-outline btn-sm" id="downloadTxt" type="button">Télécharger TXT</button>
+      </div>
+      <pre class="summary-pre" id="summaryPre"></pre>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <!-- Donnees produits puis logique applicative -->
+  <script src="data/products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
