@@ -570,11 +570,16 @@
     var view = state.config.view || "face";
     var color = state.config.color;
     var fb = fallbackPlaceholder(shapeHint(p), color, p.reference, view);
-    var src = (p.images && (view === "dos" ? p.images.back : view === "cote" ? p.images.side : p.images.front)) || fb;
+    var stored = p.images && (view === "dos" ? p.images.back : view === "cote" ? p.images.side : p.images.front);
     var img = $("#previewImage");
     img.onerror = function () { img.onerror = null; img.src = fb; };
-    // Regenere le mockup colore si on utilise les placeholders generes
-    img.src = (src && src.indexOf("data:image/svg") === 0) ? fb : (src || fb);
+    // La photo reelle (face) ne represente qu'une couleur. Les mockups SVG,
+    // eux, sont regeneres a la couleur choisie. On garde donc la vraie photo
+    // uniquement pour la couleur par defaut et on bascule sur le mockup colore
+    // des que l'utilisateur choisit une autre couleur, pour que l'apercu suive.
+    var isDefaultColor = !p.availableColors || !p.availableColors.length || color === p.availableColors[0];
+    var useReal = stored && stored.indexOf("data:image/svg") !== 0 && isDefaultColor;
+    img.src = useReal ? stored : fb;
 
     var layer = $("#previewOverlays");
     layer.innerHTML = state.config.markings.map(function (m) {

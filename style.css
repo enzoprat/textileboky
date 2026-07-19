@@ -490,18 +490,32 @@ img { max-width: 100%; display: block; }
   .toolbar select { width: 100%; min-width: 0; padding: 12px; font-size: 15px; }
   #resetFilters { grid-column: 1 / -1; width: 100%; justify-content: center; padding: 12px; }
 
-  /* Configurateur : pleine page en mode etapes */
-  .modal-panel { width: 100vw; height: 100vh; max-height: 100vh; top: 0; left: 0; transform: none; border-radius: 0; }
-  .config-body { grid-template-columns: 1fr; overflow-y: auto; }
-  .config-preview { border-right: none; border-bottom: 1px solid var(--line); }
-  .preview-stage { max-width: 280px; margin: 0 auto; width: 100%; }
+  /* Configurateur plein ecran : apercu compact en haut, controles visibles */
+  .modal-panel { width: 100vw; height: 100vh; height: 100dvh; max-height: 100dvh; top: 0; left: 0; transform: none; border-radius: 0; }
+  .config-progress { padding: 16px 16px 0; gap: 4px; }
+  .cp-bar { left: 16px; right: 16px; }
+  .config-body { display: flex; flex-direction: column; overflow-y: auto; }
+  .config-preview {
+    flex: none; flex-direction: row; align-items: center; gap: 12px;
+    border-right: none; border-bottom: 1px solid var(--line); padding: 12px 16px;
+    position: sticky; top: 0; z-index: 3;
+  }
+  .config-steps { flex: 1; }
+  .preview-stage { width: 104px; max-width: 104px; flex: none; margin: 0; }
+  .config-preview .preview-views { flex: 1; flex-wrap: wrap; justify-content: flex-start; gap: 6px; }
+  .preview-warn { display: none; }
+  .config-steps { padding: 18px 16px 22px; }
+  .cstep-head h2 { font-size: 18px; }
+  .size-summary { gap: 14px; }
   .cp-step { font-size: 0; min-width: 0; flex: 1; justify-content: center; }
   .cp-step span { font-size: 12px; }
-  .config-footer { position: sticky; bottom: 0; }
+  .config-footer { position: sticky; bottom: 0; padding: 12px 16px; }
+  .config-footer-right { flex: 1; }
+  .config-footer-right .btn { width: 100%; }
   .mk-grid { grid-template-columns: 1fr; }
   .form-grid { grid-template-columns: 1fr; }
   .summary-actions .btn { flex: 1; }
-  .modal-panel.summary-panel, .modal-panel.form-panel { height: 100vh; }
+  .modal-panel.summary-panel, .modal-panel.form-panel { height: 100vh; height: 100dvh; }
 }
 
 @media (max-width: 460px) {
@@ -510,10 +524,6 @@ img { max-width: 100%; display: block; }
   .hero-actions { flex-direction: column; }
   .hero-actions .btn { width: 100%; }
 }
-
-/* Mode etapes mobile : on masque les colonnes non actives via JS classe */
-.config-body.mobile-steps .config-preview { display: none; }
-.config-body.mobile-steps.show-preview .config-preview { display: flex; }
 
 /* ============================ Segments ============================ */
 .segments { padding: 64px 0; background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
