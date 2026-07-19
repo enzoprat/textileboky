@@ -585,11 +585,13 @@
     layer.innerHTML = state.config.markings.map(function (m) {
       var pos = zonePosition(m.zone, view);
       if (!pos) return "";
-      var content = "";
       var du = m.file && (m.file.dataUrl || state.fileStore[m.id]);
-      if (du) content = '<img src="' + du + '" alt="" />';
-      else if (m.text) content = '<span class="mk-text">' + esc(m.text) + "</span>";
-      else content = '<span class="mk-text">' + esc(m.zone) + "</span>";
+      // On n'affiche sur le vetement que les marquages reellement renseignes
+      // (visuel ou texte). Un marquage vide ne doit pas polluer l'apercu.
+      if (!du && !m.text) return "";
+      var content = du
+        ? '<img src="' + du + '" alt="" />'
+        : '<span class="mk-text">' + esc(m.text) + "</span>";
       var h = pos.h || pos.w;
       return '<div class="mk-overlay" style="left:' + pos.x + "%;top:" + pos.y + "%;width:" + pos.w + "%;height:" + h + '%">' + content + "</div>";
     }).join("");
@@ -605,8 +607,10 @@
       cp.classList.toggle("done", k < n);
     });
     $("#cpBarFill").style.width = (n / 5 * 100) + "%";
-    $("#cfgPrev").style.visibility = n === 1 ? "hidden" : "visible";
+    $("#cfgPrev").hidden = n === 1;
     var last = n === 5;
+    var stepNames = { 2: "Couleur", 3: "Tailles", 4: "Marquage", 5: "Récapitulatif" };
+    if (!last) $("#cfgNext").textContent = "Suivant : " + stepNames[n + 1] + " \u203A";
     $("#cfgNext").hidden = last;
     $("#cfgAdd").hidden = !last;
     if (last) buildConfigRecap();

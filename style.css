@@ -494,7 +494,7 @@ img { max-width: 100%; display: block; }
   .modal-panel { width: 100vw; height: 100vh; height: 100dvh; max-height: 100dvh; top: 0; left: 0; transform: none; border-radius: 0; }
   .config-progress { padding: 16px 16px 0; gap: 4px; }
   .cp-bar { left: 16px; right: 16px; }
-  .config-body { display: flex; flex-direction: column; overflow-y: auto; }
+  .config-body { display: flex; flex-direction: column; overflow-y: auto; flex: 1; min-height: 0; }
   .config-preview {
     flex: none; flex-direction: row; align-items: center; gap: 12px;
     border-right: none; border-bottom: 1px solid var(--line); padding: 12px 16px;
@@ -509,9 +509,10 @@ img { max-width: 100%; display: block; }
   .size-summary { gap: 14px; }
   .cp-step { font-size: 0; min-width: 0; flex: 1; justify-content: center; }
   .cp-step span { font-size: 12px; }
-  .config-footer { position: sticky; bottom: 0; padding: 12px 16px; }
-  .config-footer-right { flex: 1; }
-  .config-footer-right .btn { width: 100%; }
+  .config-footer { flex: none; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); }
+  #cfgPrev { flex: none; }
+  .config-footer-right { flex: 1; min-width: 0; }
+  .config-footer-right .btn { width: 100%; padding: 14px; font-size: 15px; }
   .mk-grid { grid-template-columns: 1fr; }
   .form-grid { grid-template-columns: 1fr; }
   .summary-actions .btn { flex: 1; }
