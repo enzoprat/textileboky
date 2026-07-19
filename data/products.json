@@ -1,0 +1,4789 @@
+[
+  {
+    "id": "ib320",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB320",
+    "name": "T-shirt col rond",
+    "brand": "B&C",
+    "reference": "IB320",
+    "category": "T-shirts",
+    "gender": "Unisexe",
+    "shortDescription": "T-shirt col rond jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB320-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib300",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB300",
+    "name": "T-shirt heavy col rond",
+    "brand": "B&C",
+    "reference": "IB300",
+    "category": "T-shirts",
+    "gender": "Homme",
+    "shortDescription": "T-shirt heavy col rond jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB300-6_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib301",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB301",
+    "name": "T-shirt heavy col V",
+    "brand": "B&C",
+    "reference": "IB301",
+    "category": "T-shirts",
+    "gender": "Homme",
+    "shortDescription": "T-shirt heavy col V jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB301-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib302",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB302",
+    "name": "T-shirt heavy femme",
+    "brand": "B&C",
+    "reference": "IB302",
+    "category": "T-shirts",
+    "gender": "Femme",
+    "shortDescription": "T-shirt heavy femme jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB302_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib311",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB311",
+    "name": "T-shirt manches longues",
+    "brand": "B&C",
+    "reference": "IB311",
+    "category": "T-shirts",
+    "gender": "Unisexe",
+    "shortDescription": "T-shirt manches longues jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB311-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib316",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB316",
+    "name": "T-shirt col V",
+    "brand": "B&C",
+    "reference": "IB316",
+    "category": "T-shirts",
+    "gender": "Homme",
+    "shortDescription": "T-shirt col V jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB316-3_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib321",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB321",
+    "name": "T-shirt femme col rond",
+    "brand": "B&C",
+    "reference": "IB321",
+    "category": "T-shirts",
+    "gender": "Femme",
+    "shortDescription": "T-shirt femme col rond jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB321-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib322",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB322",
+    "name": "T-shirt enfant col rond",
+    "brand": "B&C",
+    "reference": "IB322",
+    "category": "T-shirts",
+    "gender": "Enfant",
+    "shortDescription": "T-shirt enfant col rond jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "4 ans",
+      "6 ans",
+      "8 ans",
+      "10 ans",
+      "12 ans",
+      "14 ans"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB322-2_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Enfant"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib323",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB323",
+    "name": "T-shirt sport respirant",
+    "brand": "B&C",
+    "reference": "IB323",
+    "category": "T-shirts",
+    "gender": "Unisexe",
+    "shortDescription": "T-shirt sport respirant jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB323-10_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k356",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K356",
+    "name": "T-shirt sport manches courtes",
+    "brand": "Kariban",
+    "reference": "K356",
+    "category": "T-shirts",
+    "gender": "Unisexe",
+    "shortDescription": "T-shirt sport manches courtes jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K356-01_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k3032ic",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K3032IC",
+    "name": "T-shirt coton bio col rond",
+    "brand": "Kariban",
+    "reference": "K3032IC",
+    "category": "T-shirts",
+    "gender": "Unisexe",
+    "shortDescription": "T-shirt coton bio col rond jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K3032IC-16_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Unisexe",
+      "Écoresponsable"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": true
+  },
+  {
+    "id": "k381",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K381",
+    "name": "T-shirt enfant coton bio",
+    "brand": "Kariban",
+    "reference": "K381",
+    "category": "T-shirts",
+    "gender": "Enfant",
+    "shortDescription": "T-shirt enfant coton bio jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "4 ans",
+      "6 ans",
+      "8 ans",
+      "10 ans",
+      "12 ans",
+      "14 ans"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K381-03_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Enfant",
+      "Écoresponsable"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": true
+  },
+  {
+    "id": "ns300",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=NS300",
+    "name": "T-shirt coton bio femme",
+    "brand": "Native Spirit",
+    "reference": "NS300",
+    "category": "T-shirts",
+    "gender": "Femme",
+    "shortDescription": "T-shirt coton bio femme jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/NS300-15_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Femme",
+      "Écoresponsable"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": true
+  },
+  {
+    "id": "ns305",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=NS305",
+    "name": "T-shirt coton bio homme",
+    "brand": "Native Spirit",
+    "reference": "NS305",
+    "category": "T-shirts",
+    "gender": "Homme",
+    "shortDescription": "T-shirt coton bio homme jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/NS305-11_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Homme",
+      "Écoresponsable"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": true
+  },
+  {
+    "id": "pa438",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=PA438",
+    "name": "T-shirt sport respirant homme",
+    "brand": "Proact",
+    "reference": "PA438",
+    "category": "T-shirts",
+    "gender": "Homme",
+    "shortDescription": "T-shirt sport respirant homme jersey coton, surface plane idéale pour tout marquage.",
+    "fullDescription": "T-shirt en jersey de coton peigné, col renforcé et coutures durables. Surface homogène face et dos, parfaite pour la sérigraphie, le flocage, l'impression numérique ou la broderie de logo.",
+    "material": "100% coton jersey 180 g/m²",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Heather Grey",
+      "Bottle Green",
+      "Red",
+      "Royal Blue",
+      "Burgundy"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/PA438-2_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "T-shirts",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib295",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB295",
+    "name": "Polo maille piquée",
+    "brand": "B&C",
+    "reference": "IB295",
+    "category": "Polos",
+    "gender": "Unisexe",
+    "shortDescription": "Polo maille piquée maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB295-5_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib296",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB296",
+    "name": "Polo maille piquée homme",
+    "brand": "B&C",
+    "reference": "IB296",
+    "category": "Polos",
+    "gender": "Homme",
+    "shortDescription": "Polo maille piquée homme maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB296-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib297",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB297",
+    "name": "Polo maille piquée femme",
+    "brand": "B&C",
+    "reference": "IB297",
+    "category": "Polos",
+    "gender": "Femme",
+    "shortDescription": "Polo maille piquée femme maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB297_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib200",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB200",
+    "name": "Polo coton heavy",
+    "brand": "B&C",
+    "reference": "IB200",
+    "category": "Polos",
+    "gender": "Unisexe",
+    "shortDescription": "Polo coton heavy maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB200_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib222",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB222",
+    "name": "Polo femme stretch",
+    "brand": "B&C",
+    "reference": "IB222",
+    "category": "Polos",
+    "gender": "Femme",
+    "shortDescription": "Polo femme stretch maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB222-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib223",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB223",
+    "name": "Polo homme stretch",
+    "brand": "B&C",
+    "reference": "IB223",
+    "category": "Polos",
+    "gender": "Homme",
+    "shortDescription": "Polo homme stretch maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB223-2_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ib290",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=IB290",
+    "name": "Polo enfant maille piquée",
+    "brand": "B&C",
+    "reference": "IB290",
+    "category": "Polos",
+    "gender": "Enfant",
+    "shortDescription": "Polo enfant maille piquée maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "4 ans",
+      "6 ans",
+      "8 ans",
+      "10 ans",
+      "12 ans",
+      "14 ans"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/IB290_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Enfant"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k254",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K254",
+    "name": "Polo maille piquée homme",
+    "brand": "Kariban",
+    "reference": "K254",
+    "category": "Polos",
+    "gender": "Homme",
+    "shortDescription": "Polo maille piquée homme maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K254-14_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k255",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K255",
+    "name": "Polo maille piquée femme",
+    "brand": "Kariban",
+    "reference": "K255",
+    "category": "Polos",
+    "gender": "Femme",
+    "shortDescription": "Polo maille piquée femme maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K255-4_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k243",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K243",
+    "name": "Polo coton lourd homme",
+    "brand": "Kariban",
+    "reference": "K243",
+    "category": "Polos",
+    "gender": "Homme",
+    "shortDescription": "Polo coton lourd homme maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K243-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k272",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K272",
+    "name": "Polo manches longues",
+    "brand": "Kariban",
+    "reference": "K272",
+    "category": "Polos",
+    "gender": "Unisexe",
+    "shortDescription": "Polo manches longues maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K272-4_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wk274",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WK274",
+    "name": "Polo workwear bicolore",
+    "brand": "WK. Designed To Work",
+    "reference": "WK274",
+    "category": "Polos",
+    "gender": "Unisexe",
+    "shortDescription": "Polo workwear bicolore maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WK274-4_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "pa489",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=PA489",
+    "name": "Polo sport respirant",
+    "brand": "Proact",
+    "reference": "PA489",
+    "category": "Polos",
+    "gender": "Unisexe",
+    "shortDescription": "Polo sport respirant maille piquée, col côtelé, tenue impeccable.",
+    "fullDescription": "Polo en maille piquée, col et bas de manches côtelé, patte de boutonnage renforcée. Tenue soignée et durable, idéal pour la broderie poitrine et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton, maille piquée 200 g/m²",
+    "availableColors": [
+      "White",
+      "Navy",
+      "Black",
+      "Royal Blue",
+      "Red",
+      "Bottle Green",
+      "Sky Blue"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/PA489-1_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polos",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k487",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K487",
+    "name": "Sweat col rond molleton",
+    "brand": "Kariban",
+    "reference": "K487",
+    "category": "Sweats",
+    "gender": "Unisexe",
+    "shortDescription": "Sweat col rond molleton molleton gratté, confort et grandes zones de marquage.",
+    "fullDescription": "Sweat en molleton gratté intérieur, bord-côtes élasthanne, coupe confort. Large surface poitrine et dos, idéale pour les grands marquages d'équipe, de club ou d'événement.",
+    "material": "80% coton / 20% polyester molleton 280 g/m²",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K487-14_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sweats",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k443",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K443",
+    "name": "Sweat capuche molleton",
+    "brand": "Kariban",
+    "reference": "K443",
+    "category": "Sweats",
+    "gender": "Unisexe",
+    "shortDescription": "Sweat capuche molleton molleton gratté, confort et grandes zones de marquage.",
+    "fullDescription": "Sweat en molleton gratté intérieur, bord-côtes élasthanne, coupe confort. Large surface poitrine et dos, idéale pour les grands marquages d'équipe, de club ou d'événement.",
+    "material": "80% coton / 20% polyester molleton 280 g/m²",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K443-11_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sweats",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k444",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K444",
+    "name": "Sweat capuche zippé",
+    "brand": "Kariban",
+    "reference": "K444",
+    "category": "Sweats",
+    "gender": "Unisexe",
+    "shortDescription": "Sweat capuche zippé molleton gratté, confort et grandes zones de marquage.",
+    "fullDescription": "Sweat en molleton gratté intérieur, bord-côtes élasthanne, coupe confort. Large surface poitrine et dos, idéale pour les grands marquages d'équipe, de club ou d'événement.",
+    "material": "80% coton / 20% polyester molleton 280 g/m²",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K444-13_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sweats",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k476",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K476",
+    "name": "Sweat capuche premium",
+    "brand": "Kariban",
+    "reference": "K476",
+    "category": "Sweats",
+    "gender": "Unisexe",
+    "shortDescription": "Sweat capuche premium molleton gratté, confort et grandes zones de marquage.",
+    "fullDescription": "Sweat en molleton gratté intérieur, bord-côtes élasthanne, coupe confort. Large surface poitrine et dos, idéale pour les grands marquages d'équipe, de club ou d'événement.",
+    "material": "80% coton / 20% polyester molleton 280 g/m²",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K476-11_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sweats",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k477",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K477",
+    "name": "Sweat capuche zippé premium",
+    "brand": "Kariban",
+    "reference": "K477",
+    "category": "Sweats",
+    "gender": "Unisexe",
+    "shortDescription": "Sweat capuche zippé premium molleton gratté, confort et grandes zones de marquage.",
+    "fullDescription": "Sweat en molleton gratté intérieur, bord-côtes élasthanne, coupe confort. Large surface poitrine et dos, idéale pour les grands marquages d'équipe, de club ou d'événement.",
+    "material": "80% coton / 20% polyester molleton 280 g/m²",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K477-6_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sweats",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wu620",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WU620",
+    "name": "Sweat capuche unisexe",
+    "brand": "B&C",
+    "reference": "WU620",
+    "category": "Sweats",
+    "gender": "Unisexe",
+    "shortDescription": "Sweat capuche unisexe molleton gratté, confort et grandes zones de marquage.",
+    "fullDescription": "Sweat en molleton gratté intérieur, bord-côtes élasthanne, coupe confort. Large surface poitrine et dos, idéale pour les grands marquages d'équipe, de club ou d'événement.",
+    "material": "80% coton / 20% polyester molleton 280 g/m²",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/CGWU620-6_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sweats",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ns400",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=NS400",
+    "name": "Sweat col rond coton bio",
+    "brand": "Native Spirit",
+    "reference": "NS400",
+    "category": "Sweats",
+    "gender": "Unisexe",
+    "shortDescription": "Sweat col rond coton bio molleton gratté, confort et grandes zones de marquage.",
+    "fullDescription": "Sweat en molleton gratté intérieur, bord-côtes élasthanne, coupe confort. Large surface poitrine et dos, idéale pour les grands marquages d'équipe, de club ou d'événement.",
+    "material": "80% coton / 20% polyester molleton 280 g/m²",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/NS400-8_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sweats",
+      "Unisexe",
+      "Écoresponsable"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": true
+  },
+  {
+    "id": "k506",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K506",
+    "name": "Chemise popeline femme",
+    "brand": "Kariban",
+    "reference": "K506",
+    "category": "Chemises",
+    "gender": "Femme",
+    "shortDescription": "Chemise popeline femme coupe soignée, finition professionnelle.",
+    "fullDescription": "Chemise à col classique, coupe ajustée et finitions soignées. Idéale pour une tenue professionnelle personnalisée par broderie discrète cœur ou marquage transfert.",
+    "material": "Popeline / oxford polycoton, coupe ajustée",
+    "availableColors": [
+      "White",
+      "Sky Blue",
+      "Navy",
+      "Black",
+      "Grey"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K506-9_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Chemises",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k515",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K515",
+    "name": "Chemise oxford homme",
+    "brand": "Kariban",
+    "reference": "K515",
+    "category": "Chemises",
+    "gender": "Homme",
+    "shortDescription": "Chemise oxford homme coupe soignée, finition professionnelle.",
+    "fullDescription": "Chemise à col classique, coupe ajustée et finitions soignées. Idéale pour une tenue professionnelle personnalisée par broderie discrète cœur ou marquage transfert.",
+    "material": "Popeline / oxford polycoton, coupe ajustée",
+    "availableColors": [
+      "White",
+      "Sky Blue",
+      "Navy",
+      "Black",
+      "Grey"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K515-12_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Chemises",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k514",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K514",
+    "name": "Chemise oxford femme",
+    "brand": "Kariban",
+    "reference": "K514",
+    "category": "Chemises",
+    "gender": "Femme",
+    "shortDescription": "Chemise oxford femme coupe soignée, finition professionnelle.",
+    "fullDescription": "Chemise à col classique, coupe ajustée et finitions soignées. Idéale pour une tenue professionnelle personnalisée par broderie discrète cœur ou marquage transfert.",
+    "material": "Popeline / oxford polycoton, coupe ajustée",
+    "availableColors": [
+      "White",
+      "Sky Blue",
+      "Navy",
+      "Black",
+      "Grey"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K514-3_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Chemises",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k512",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K512",
+    "name": "Chemise popeline homme",
+    "brand": "Kariban",
+    "reference": "K512",
+    "category": "Chemises",
+    "gender": "Homme",
+    "shortDescription": "Chemise popeline homme coupe soignée, finition professionnelle.",
+    "fullDescription": "Chemise à col classique, coupe ajustée et finitions soignées. Idéale pour une tenue professionnelle personnalisée par broderie discrète cœur ou marquage transfert.",
+    "material": "Popeline / oxford polycoton, coupe ajustée",
+    "availableColors": [
+      "White",
+      "Sky Blue",
+      "Navy",
+      "Black",
+      "Grey"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K512-10_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Chemises",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k513",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K513",
+    "name": "Chemise manches longues homme",
+    "brand": "Kariban",
+    "reference": "K513",
+    "category": "Chemises",
+    "gender": "Homme",
+    "shortDescription": "Chemise manches longues homme coupe soignée, finition professionnelle.",
+    "fullDescription": "Chemise à col classique, coupe ajustée et finitions soignées. Idéale pour une tenue professionnelle personnalisée par broderie discrète cœur ou marquage transfert.",
+    "material": "Popeline / oxford polycoton, coupe ajustée",
+    "availableColors": [
+      "White",
+      "Sky Blue",
+      "Navy",
+      "Black",
+      "Grey"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K513-8_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Chemises",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k516",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K516",
+    "name": "Chemise stretch homme",
+    "brand": "Kariban",
+    "reference": "K516",
+    "category": "Chemises",
+    "gender": "Homme",
+    "shortDescription": "Chemise stretch homme coupe soignée, finition professionnelle.",
+    "fullDescription": "Chemise à col classique, coupe ajustée et finitions soignées. Idéale pour une tenue professionnelle personnalisée par broderie discrète cœur ou marquage transfert.",
+    "material": "Popeline / oxford polycoton, coupe ajustée",
+    "availableColors": [
+      "White",
+      "Sky Blue",
+      "Navy",
+      "Black",
+      "Grey"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K516-9_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Chemises",
+      "Homme"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k548",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K548",
+    "name": "Chemise chambray",
+    "brand": "Kariban",
+    "reference": "K548",
+    "category": "Chemises",
+    "gender": "Unisexe",
+    "shortDescription": "Chemise chambray coupe soignée, finition professionnelle.",
+    "fullDescription": "Chemise à col classique, coupe ajustée et finitions soignées. Idéale pour une tenue professionnelle personnalisée par broderie discrète cœur ou marquage transfert.",
+    "material": "Popeline / oxford polycoton, coupe ajustée",
+    "availableColors": [
+      "White",
+      "Sky Blue",
+      "Navy",
+      "Black",
+      "Grey"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K548-3_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Chemises",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k961",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K961",
+    "name": "Pull col rond fin",
+    "brand": "Kariban",
+    "reference": "K961",
+    "category": "Pulls",
+    "gender": "Unisexe",
+    "shortDescription": "Pull col rond fin maille fine, élégant et confortable.",
+    "fullDescription": "Pull en maille fine et douce, col et bords côtelé. Style habillé adapté à la broderie de logo poitrine, idéal pour les tenues d'accueil et événements.",
+    "material": "Maille fine acrylique / coton",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K961-7_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Pulls",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k962",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K962",
+    "name": "Pull col V fin",
+    "brand": "Kariban",
+    "reference": "K962",
+    "category": "Pulls",
+    "gender": "Unisexe",
+    "shortDescription": "Pull col V fin maille fine, élégant et confortable.",
+    "fullDescription": "Pull en maille fine et douce, col et bords côtelé. Style habillé adapté à la broderie de logo poitrine, idéal pour les tenues d'accueil et événements.",
+    "material": "Maille fine acrylique / coton",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K962-4_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Pulls",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k968",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K968",
+    "name": "Cardigan boutonné",
+    "brand": "Kariban",
+    "reference": "K968",
+    "category": "Pulls",
+    "gender": "Unisexe",
+    "shortDescription": "Cardigan boutonné maille fine, élégant et confortable.",
+    "fullDescription": "Pull en maille fine et douce, col et bords côtelé. Style habillé adapté à la broderie de logo poitrine, idéal pour les tenues d'accueil et événements.",
+    "material": "Maille fine acrylique / coton",
+    "availableColors": [
+      "Heather Grey",
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "White"
+    ],
+    "selectedColor": "Heather Grey",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K968-7_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Pulls",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k615",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K615",
+    "name": "Parka 3 en 1",
+    "brand": "Kariban",
+    "reference": "K615",
+    "category": "Vestes & Parkas",
+    "gender": "Unisexe",
+    "shortDescription": "Parka 3 en 1 chaude et déperlante, look professionnel.",
+    "fullDescription": "Veste isolante et déperlante, fermeture zippée pleine longueur et poches. Base robuste pour la broderie de logo entreprise cœur ou dos, en transfert ou flocage.",
+    "material": "Extérieur 100% polyester déperlant, isolation",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K6150-04_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Vestes & Parkas",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k616",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K616",
+    "name": "Veste imperméable",
+    "brand": "Kariban",
+    "reference": "K616",
+    "category": "Vestes & Parkas",
+    "gender": "Unisexe",
+    "shortDescription": "Veste imperméable chaude et déperlante, look professionnel.",
+    "fullDescription": "Veste isolante et déperlante, fermeture zippée pleine longueur et poches. Base robuste pour la broderie de logo entreprise cœur ou dos, en transfert ou flocage.",
+    "material": "Extérieur 100% polyester déperlant, isolation",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K616-12_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Vestes & Parkas",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k6111",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K6111",
+    "name": "Doudoune légère matelassée",
+    "brand": "Kariban",
+    "reference": "K6111",
+    "category": "Vestes & Parkas",
+    "gender": "Unisexe",
+    "shortDescription": "Doudoune légère matelassée chaude et déperlante, look professionnel.",
+    "fullDescription": "Veste isolante et déperlante, fermeture zippée pleine longueur et poches. Base robuste pour la broderie de logo entreprise cœur ou dos, en transfert ou flocage.",
+    "material": "Extérieur 100% polyester déperlant, isolation",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K6111-2_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Vestes & Parkas",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k611",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K611",
+    "name": "Doudoune capuche matelassée",
+    "brand": "Kariban",
+    "reference": "K611",
+    "category": "Vestes & Parkas",
+    "gender": "Unisexe",
+    "shortDescription": "Doudoune capuche matelassée chaude et déperlante, look professionnel.",
+    "fullDescription": "Veste isolante et déperlante, fermeture zippée pleine longueur et poches. Base robuste pour la broderie de logo entreprise cœur ou dos, en transfert ou flocage.",
+    "material": "Extérieur 100% polyester déperlant, isolation",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K6110-2_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Vestes & Parkas",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k911",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K911",
+    "name": "Veste polaire zippée",
+    "brand": "Kariban",
+    "reference": "K911",
+    "category": "Polaires & Softshells",
+    "gender": "Unisexe",
+    "shortDescription": "Veste polaire zippée respirante et coupe-vent, marquage entreprise.",
+    "fullDescription": "Veste polaire ou softshell respirante, coupe-vent et déperlante, col montant et poches zippées. Excellente base pour la broderie de logo entreprise.",
+    "material": "Polaire / softshell polyester respirant",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K911-6_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polaires & Softshells",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k912",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K912",
+    "name": "Veste polaire micro",
+    "brand": "Kariban",
+    "reference": "K912",
+    "category": "Polaires & Softshells",
+    "gender": "Unisexe",
+    "shortDescription": "Veste polaire micro respirante et coupe-vent, marquage entreprise.",
+    "fullDescription": "Veste polaire ou softshell respirante, coupe-vent et déperlante, col montant et poches zippées. Excellente base pour la broderie de logo entreprise.",
+    "material": "Polaire / softshell polyester respirant",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K912-6_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polaires & Softshells",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k906",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K906",
+    "name": "Veste softshell 2 couches",
+    "brand": "Kariban",
+    "reference": "K906",
+    "category": "Polaires & Softshells",
+    "gender": "Unisexe",
+    "shortDescription": "Veste softshell 2 couches respirante et coupe-vent, marquage entreprise.",
+    "fullDescription": "Veste polaire ou softshell respirante, coupe-vent et déperlante, col montant et poches zippées. Excellente base pour la broderie de logo entreprise.",
+    "material": "Polaire / softshell polyester respirant",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K906-5_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polaires & Softshells",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "r231m",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=R231M",
+    "name": "Veste softshell technique",
+    "brand": "Result",
+    "reference": "R231M",
+    "category": "Polaires & Softshells",
+    "gender": "Unisexe",
+    "shortDescription": "Veste softshell technique respirante et coupe-vent, marquage entreprise.",
+    "fullDescription": "Veste polaire ou softshell respirante, coupe-vent et déperlante, col montant et poches zippées. Excellente base pour la broderie de logo entreprise.",
+    "material": "Polaire / softshell polyester respirant",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/R231M_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Polaires & Softshells",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k6113",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K6113",
+    "name": "Doudoune sans manches matelassée",
+    "brand": "Kariban",
+    "reference": "K6113",
+    "category": "Bodywarmers",
+    "gender": "Unisexe",
+    "shortDescription": "Doudoune sans manches matelassée sans manches, chaud et léger.",
+    "fullDescription": "Bodywarmer sans manches matelassé à garnissage isolant, déperlant, col montant et poches zippées. Surface poitrine et dos idéale pour broderie et transfert.",
+    "material": "100% polyester matelassé, garnissage isolant",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K6113-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Bodywarmers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k6122",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K6122",
+    "name": "Bodywarmer matelassé",
+    "brand": "Kariban",
+    "reference": "K6122",
+    "category": "Bodywarmers",
+    "gender": "Unisexe",
+    "shortDescription": "Bodywarmer matelassé sans manches, chaud et léger.",
+    "fullDescription": "Bodywarmer sans manches matelassé à garnissage isolant, déperlant, col montant et poches zippées. Surface poitrine et dos idéale pour broderie et transfert.",
+    "material": "100% polyester matelassé, garnissage isolant",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K6122-4_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Bodywarmers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k6120",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K6120",
+    "name": "Bodywarmer capuche",
+    "brand": "Kariban",
+    "reference": "K6120",
+    "category": "Bodywarmers",
+    "gender": "Unisexe",
+    "shortDescription": "Bodywarmer capuche sans manches, chaud et léger.",
+    "fullDescription": "Bodywarmer sans manches matelassé à garnissage isolant, déperlant, col montant et poches zippées. Surface poitrine et dos idéale pour broderie et transfert.",
+    "material": "100% polyester matelassé, garnissage isolant",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K6120_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Bodywarmers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k700",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K700",
+    "name": "Pantalon chino",
+    "brand": "Kariban",
+    "reference": "K700",
+    "category": "Pantalons & Shorts",
+    "gender": "Unisexe",
+    "shortDescription": "Pantalon chino coupe droite résistante, multipoches.",
+    "fullDescription": "Pantalon ou short en sergé résistant, coupe droite, poches fonctionnelles et renforts. Marquage possible cuisse ou poche, idéal pour les tenues de travail personnalisées.",
+    "material": "Sergé polycoton résistant",
+    "availableColors": [
+      "Navy",
+      "Black",
+      "Grey",
+      "Khaki",
+      "Sand"
+    ],
+    "selectedColor": "Navy",
+    "availableSizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K700_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Pantalons & Shorts",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cuisse gauche",
+      "Cuisse droite",
+      "Poche arrière"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k701",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K701",
+    "name": "Pantalon chino femme",
+    "brand": "Kariban",
+    "reference": "K701",
+    "category": "Pantalons & Shorts",
+    "gender": "Femme",
+    "shortDescription": "Pantalon chino femme coupe droite résistante, multipoches.",
+    "fullDescription": "Pantalon ou short en sergé résistant, coupe droite, poches fonctionnelles et renforts. Marquage possible cuisse ou poche, idéal pour les tenues de travail personnalisées.",
+    "material": "Sergé polycoton résistant",
+    "availableColors": [
+      "Navy",
+      "Black",
+      "Grey",
+      "Khaki",
+      "Sand"
+    ],
+    "selectedColor": "Navy",
+    "availableSizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K701_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Pantalons & Shorts",
+      "Femme"
+    ],
+    "customizationZones": [
+      "Cuisse gauche",
+      "Cuisse droite",
+      "Poche arrière"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wk738",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WK738",
+    "name": "Pantalon de travail multipoches",
+    "brand": "WK. Designed To Work",
+    "reference": "WK738",
+    "category": "Pantalons & Shorts",
+    "gender": "Unisexe",
+    "shortDescription": "Pantalon de travail multipoches coupe droite résistante, multipoches.",
+    "fullDescription": "Pantalon ou short en sergé résistant, coupe droite, poches fonctionnelles et renforts. Marquage possible cuisse ou poche, idéal pour les tenues de travail personnalisées.",
+    "material": "Sergé polycoton résistant",
+    "availableColors": [
+      "Navy",
+      "Black",
+      "Grey",
+      "Khaki",
+      "Sand"
+    ],
+    "selectedColor": "Navy",
+    "availableSizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WK738-01_2024.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Pantalons & Shorts",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cuisse gauche",
+      "Cuisse droite",
+      "Poche arrière"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wk739",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WK739",
+    "name": "Short de travail multipoches",
+    "brand": "WK. Designed To Work",
+    "reference": "WK739",
+    "category": "Pantalons & Shorts",
+    "gender": "Unisexe",
+    "shortDescription": "Short de travail multipoches coupe droite résistante, multipoches.",
+    "fullDescription": "Pantalon ou short en sergé résistant, coupe droite, poches fonctionnelles et renforts. Marquage possible cuisse ou poche, idéal pour les tenues de travail personnalisées.",
+    "material": "Sergé polycoton résistant",
+    "availableColors": [
+      "Navy",
+      "Black",
+      "Grey",
+      "Khaki",
+      "Sand"
+    ],
+    "selectedColor": "Navy",
+    "availableSizes": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46",
+      "48",
+      "50"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WK739-7_2024.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Pantalons & Shorts",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cuisse gauche",
+      "Cuisse droite",
+      "Poche arrière"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wk650",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WK650",
+    "name": "Veste de travail sergé",
+    "brand": "WK. Designed To Work",
+    "reference": "WK650",
+    "category": "Workwear",
+    "gender": "Unisexe",
+    "shortDescription": "Veste de travail sergé robuste, multipoches, usage intensif.",
+    "fullDescription": "Vêtement workwear en sergé robuste, multipoches fonctionnelles, renforts aux zones d'usure et fermeture zippée. Conçu pour un usage professionnel intensif et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton sergé 245 g/m²",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WK650-7_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Workwear",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wk500",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WK500",
+    "name": "Blouson de travail",
+    "brand": "WK. Designed To Work",
+    "reference": "WK500",
+    "category": "Workwear",
+    "gender": "Unisexe",
+    "shortDescription": "Blouson de travail robuste, multipoches, usage intensif.",
+    "fullDescription": "Vêtement workwear en sergé robuste, multipoches fonctionnelles, renforts aux zones d'usure et fermeture zippée. Conçu pour un usage professionnel intensif et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton sergé 245 g/m²",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WK500-10_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Workwear",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wk510",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WK510",
+    "name": "Gilet de travail multipoches",
+    "brand": "WK. Designed To Work",
+    "reference": "WK510",
+    "category": "Workwear",
+    "gender": "Unisexe",
+    "shortDescription": "Gilet de travail multipoches robuste, multipoches, usage intensif.",
+    "fullDescription": "Vêtement workwear en sergé robuste, multipoches fonctionnelles, renforts aux zones d'usure et fermeture zippée. Conçu pour un usage professionnel intensif et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton sergé 245 g/m²",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WK510-2_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Workwear",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "wk750",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=WK750",
+    "name": "Combinaison de travail",
+    "brand": "WK. Designed To Work",
+    "reference": "WK750",
+    "category": "Workwear",
+    "gender": "Unisexe",
+    "shortDescription": "Combinaison de travail robuste, multipoches, usage intensif.",
+    "fullDescription": "Vêtement workwear en sergé robuste, multipoches fonctionnelles, renforts aux zones d'usure et fermeture zippée. Conçu pour un usage professionnel intensif et le marquage d'entreprise.",
+    "material": "65% polyester / 35% coton sergé 245 g/m²",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Grey",
+      "Khaki"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WK750-2_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Workwear",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Cœur gauche",
+      "Cœur droit",
+      "Face centre",
+      "Dos haut",
+      "Dos centre",
+      "Manche gauche",
+      "Manche droite"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp111",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP111",
+    "name": "Casquette trucker 5 panneaux",
+    "brand": "K-up",
+    "reference": "KP111",
+    "category": "Casquettes",
+    "gender": "Unisexe",
+    "shortDescription": "Casquette trucker 5 panneaux visière renforcée, panneau avant personnalisable.",
+    "fullDescription": "Casquette à visière renforcée et fermeture réglable. Le panneau avant offre une surface idéale pour la broderie ou l'impression de logo.",
+    "material": "Coton sergé / polyester, fermeture réglable",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KP111_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Casquettes",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Casquette panneau avant",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp011",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP011",
+    "name": "Casquette baseball 6 panneaux",
+    "brand": "K-up",
+    "reference": "KP011",
+    "category": "Casquettes",
+    "gender": "Unisexe",
+    "shortDescription": "Casquette baseball 6 panneaux visière renforcée, panneau avant personnalisable.",
+    "fullDescription": "Casquette à visière renforcée et fermeture réglable. Le panneau avant offre une surface idéale pour la broderie ou l'impression de logo.",
+    "material": "Coton sergé / polyester, fermeture réglable",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KP011-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Casquettes",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Casquette panneau avant",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp150",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP150",
+    "name": "Casquette sport respirante",
+    "brand": "K-up",
+    "reference": "KP150",
+    "category": "Casquettes",
+    "gender": "Unisexe",
+    "shortDescription": "Casquette sport respirante visière renforcée, panneau avant personnalisable.",
+    "fullDescription": "Casquette à visière renforcée et fermeture réglable. Le panneau avant offre une surface idéale pour la broderie ou l'impression de logo.",
+    "material": "Coton sergé / polyester, fermeture réglable",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WKP150-WK760_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Casquettes",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Casquette panneau avant",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp122",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP122",
+    "name": "Casquette 5 panneaux coton",
+    "brand": "K-up",
+    "reference": "KP122",
+    "category": "Casquettes",
+    "gender": "Unisexe",
+    "shortDescription": "Casquette 5 panneaux coton visière renforcée, panneau avant personnalisable.",
+    "fullDescription": "Casquette à visière renforcée et fermeture réglable. Le panneau avant offre une surface idéale pour la broderie ou l'impression de logo.",
+    "material": "Coton sergé / polyester, fermeture réglable",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/WKP122-01_2024.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Casquettes",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Casquette panneau avant",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp128",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP128",
+    "name": "Casquette trucker mesh",
+    "brand": "K-up",
+    "reference": "KP128",
+    "category": "Casquettes",
+    "gender": "Unisexe",
+    "shortDescription": "Casquette trucker mesh visière renforcée, panneau avant personnalisable.",
+    "fullDescription": "Casquette à visière renforcée et fermeture réglable. Le panneau avant offre une surface idéale pour la broderie ou l'impression de logo.",
+    "material": "Coton sergé / polyester, fermeture réglable",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KP128-2_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Casquettes",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Casquette panneau avant",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp160",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP160",
+    "name": "Casquette snapback plate",
+    "brand": "K-up",
+    "reference": "KP160",
+    "category": "Casquettes",
+    "gender": "Unisexe",
+    "shortDescription": "Casquette snapback plate visière renforcée, panneau avant personnalisable.",
+    "fullDescription": "Casquette à visière renforcée et fermeture réglable. Le panneau avant offre une surface idéale pour la broderie ou l'impression de logo.",
+    "material": "Coton sergé / polyester, fermeture réglable",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KP160_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Casquettes",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Casquette panneau avant",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp031",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP031",
+    "name": "Bonnet tricot à revers",
+    "brand": "K-up",
+    "reference": "KP031",
+    "category": "Bonnets",
+    "gender": "Unisexe",
+    "shortDescription": "Bonnet tricot à revers maille chaude, revers propre pour écusson.",
+    "fullDescription": "Bonnet en maille tricotée chaude, coupe ajustée. Le revers offre une zone propre pour la broderie ou l'écusson brodé.",
+    "material": "100% acrylique tricoté",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KP031-7_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Bonnets",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bonnet face",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp514",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP514",
+    "name": "Bonnet maille fine",
+    "brand": "K-up",
+    "reference": "KP514",
+    "category": "Bonnets",
+    "gender": "Unisexe",
+    "shortDescription": "Bonnet maille fine maille chaude, revers propre pour écusson.",
+    "fullDescription": "Bonnet en maille tricotée chaude, coupe ajustée. Le revers offre une zone propre pour la broderie ou l'écusson brodé.",
+    "material": "100% acrylique tricoté",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KP514-3_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Bonnets",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bonnet face",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "kp515",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KP515",
+    "name": "Bonnet double épaisseur",
+    "brand": "K-up",
+    "reference": "KP515",
+    "category": "Bonnets",
+    "gender": "Unisexe",
+    "shortDescription": "Bonnet double épaisseur maille chaude, revers propre pour écusson.",
+    "fullDescription": "Bonnet en maille tricotée chaude, coupe ajustée. Le revers offre une zone propre pour la broderie ou l'écusson brodé.",
+    "material": "100% acrylique tricoté",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "White",
+      "Bottle Green",
+      "Red",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KP515-2_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Bonnets",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bonnet face",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ki5102",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KI5102",
+    "name": "Sac à dos loisir",
+    "brand": "Kimood",
+    "reference": "KI5102",
+    "category": "Sacs",
+    "gender": "Unisexe",
+    "shortDescription": "Sac à dos loisir grande surface plane, idéale à l'impression.",
+    "fullDescription": "Sac résistant à coutures renforcées, grande surface plane recto verso, parfaite pour l'impression et la sérigraphie de logo.",
+    "material": "Coton / polyester résistant",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Sand"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KI5102-9_2021.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": null
+    },
+    "views": [
+      "face",
+      "dos"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sacs",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Face centre",
+      "Avant",
+      "Arrière"
+    ],
+    "compatibleMarkings": [
+      "Sérigraphie",
+      "Impression",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "ki0223",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KI0223",
+    "name": "Tote bag anses longues",
+    "brand": "Kimood",
+    "reference": "KI0223",
+    "category": "Sacs",
+    "gender": "Unisexe",
+    "shortDescription": "Tote bag anses longues grande surface plane, idéale à l'impression.",
+    "fullDescription": "Sac résistant à coutures renforcées, grande surface plane recto verso, parfaite pour l'impression et la sérigraphie de logo.",
+    "material": "Coton / polyester résistant",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Sand"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KI0223-P_2017.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": null
+    },
+    "views": [
+      "face",
+      "dos"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sacs",
+      "Unisexe",
+      "Écoresponsable"
+    ],
+    "customizationZones": [
+      "Face centre",
+      "Avant",
+      "Arrière"
+    ],
+    "compatibleMarkings": [
+      "Sérigraphie",
+      "Impression",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": true
+  },
+  {
+    "id": "ki0403",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=KI0403",
+    "name": "Sac cordon à dos",
+    "brand": "Kimood",
+    "reference": "KI0403",
+    "category": "Sacs",
+    "gender": "Unisexe",
+    "shortDescription": "Sac cordon à dos grande surface plane, idéale à l'impression.",
+    "fullDescription": "Sac résistant à coutures renforcées, grande surface plane recto verso, parfaite pour l'impression et la sérigraphie de logo.",
+    "material": "Coton / polyester résistant",
+    "availableColors": [
+      "White",
+      "Black",
+      "Navy",
+      "Sand"
+    ],
+    "selectedColor": "White",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/KI0403_2021.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": null
+    },
+    "views": [
+      "face",
+      "dos"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Sacs",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Face centre",
+      "Avant",
+      "Arrière"
+    ],
+    "compatibleMarkings": [
+      "Sérigraphie",
+      "Impression",
+      "Transfert",
+      "Flocage"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k885",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K885",
+    "name": "Tablier bavette long",
+    "brand": "Kariban",
+    "reference": "K885",
+    "category": "Tabliers",
+    "gender": "Unisexe",
+    "shortDescription": "Tablier bavette long sergé résistant, bavette personnalisable.",
+    "fullDescription": "Tablier professionnel en sergé résistant, cordons ajustables et poche. La bavette offre une belle surface pour la broderie ou le marquage du logo établissement.",
+    "material": "Sergé polycoton, cordons ajustables",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K885-11_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Tabliers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bavette",
+      "Poche centre",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k897",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K897",
+    "name": "Tablier court de service",
+    "brand": "Kariban",
+    "reference": "K897",
+    "category": "Tabliers",
+    "gender": "Unisexe",
+    "shortDescription": "Tablier court de service sergé résistant, bavette personnalisable.",
+    "fullDescription": "Tablier professionnel en sergé résistant, cordons ajustables et poche. La bavette offre une belle surface pour la broderie ou le marquage du logo établissement.",
+    "material": "Sergé polycoton, cordons ajustables",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K897-13_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Tabliers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bavette",
+      "Poche centre",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k899",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K899",
+    "name": "Tablier bistro long",
+    "brand": "Kariban",
+    "reference": "K899",
+    "category": "Tabliers",
+    "gender": "Unisexe",
+    "shortDescription": "Tablier bistro long sergé résistant, bavette personnalisable.",
+    "fullDescription": "Tablier professionnel en sergé résistant, cordons ajustables et poche. La bavette offre une belle surface pour la broderie ou le marquage du logo établissement.",
+    "material": "Sergé polycoton, cordons ajustables",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K899-11_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Tabliers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bavette",
+      "Poche centre",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k886",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K886",
+    "name": "Tablier bavette court",
+    "brand": "Kariban",
+    "reference": "K886",
+    "category": "Tabliers",
+    "gender": "Unisexe",
+    "shortDescription": "Tablier bavette court sergé résistant, bavette personnalisable.",
+    "fullDescription": "Tablier professionnel en sergé résistant, cordons ajustables et poche. La bavette offre une belle surface pour la broderie ou le marquage du logo établissement.",
+    "material": "Sergé polycoton, cordons ajustables",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K886-3_2026.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Tabliers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bavette",
+      "Poche centre",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  },
+  {
+    "id": "k887",
+    "sourceUrl": "https://www.toptex.com/catalogsearch/result/?q=K887",
+    "name": "Tablier à poche",
+    "brand": "Kariban",
+    "reference": "K887",
+    "category": "Tabliers",
+    "gender": "Unisexe",
+    "shortDescription": "Tablier à poche sergé résistant, bavette personnalisable.",
+    "fullDescription": "Tablier professionnel en sergé résistant, cordons ajustables et poche. La bavette offre une belle surface pour la broderie ou le marquage du logo établissement.",
+    "material": "Sergé polycoton, cordons ajustables",
+    "availableColors": [
+      "Black",
+      "Navy",
+      "Bottle Green",
+      "Burgundy",
+      "Grey"
+    ],
+    "selectedColor": "Black",
+    "availableSizes": [
+      "Taille unique"
+    ],
+    "images": {
+      "front": "https://cdn.toptex.com/pictures/K887-13_2025.jpg?w=660",
+      "back": "[mockup généré]",
+      "side": "[mockup généré]"
+    },
+    "views": [
+      "face",
+      "dos",
+      "cote"
+    ],
+    "priceIndicative": null,
+    "tags": [
+      "Tabliers",
+      "Unisexe"
+    ],
+    "customizationZones": [
+      "Bavette",
+      "Poche centre",
+      "Face centre"
+    ],
+    "compatibleMarkings": [
+      "Broderie",
+      "Flocage",
+      "Sérigraphie",
+      "Impression",
+      "Transfert"
+    ],
+    "isEco": false
+  }
+]
