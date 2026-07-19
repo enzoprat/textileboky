@@ -26,11 +26,33 @@
         <a href="#faq">FAQ</a>
       </nav>
       <button class="btn btn-ghost btn-request" id="openRequestBtn" type="button">
-        Ma demande
+        <span class="btn-request-label">Ma demande</span>
         <span class="request-count" id="requestCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
       </button>
     </div>
   </header>
+
+  <!-- ===================== MENU MOBILE ===================== -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-backdrop" data-nav-close></div>
+    <nav class="mobile-nav-panel" aria-label="Navigation mobile">
+      <div class="mobile-nav-head">
+        <span class="mobile-nav-title">Menu</span>
+        <button class="mobile-nav-close" id="navClose" type="button" aria-label="Fermer le menu">&times;</button>
+      </div>
+      <a href="#catalogue" data-nav-close>Catalogue</a>
+      <a href="#ecuries" data-nav-close>Nos écuries</a>
+      <a href="#livraison" data-nav-close>Livraison</a>
+      <a href="#process" data-nav-close>Comment ça marche</a>
+      <a href="#faq" data-nav-close>FAQ</a>
+      <button class="btn btn-primary btn-block mobile-nav-cta" id="mobileRequestBtn" type="button">
+        Ma demande <span class="request-count" id="mobileRequestCount">0</span>
+      </button>
+    </nav>
+  </div>
 
   <main>
     <!-- ============================ ACCUEIL ============================ -->
@@ -126,6 +148,13 @@
           <button class="btn btn-ghost btn-sm" id="ecurieClear" type="button">Voir tout le catalogue</button>
         </div>
 
+        <!-- Selecteur de type de produit (mobile) -->
+        <label class="category-select-wrap">
+          <span class="category-select-label">Type de produit</span>
+          <select id="categorySelect" aria-label="Type de produit"></select>
+        </label>
+
+        <!-- Puces de categorie (desktop) -->
         <div class="filters" id="categoryFilters" role="tablist" aria-label="Catégories"></div>
 
         <div class="toolbar">

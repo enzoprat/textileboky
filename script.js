@@ -141,12 +141,17 @@
     fc.addEventListener("click", function (e) {
       var btn = e.target.closest(".filter-chip");
       if (!btn) return;
-      $$(".filter-chip", fc).forEach(function (b) { b.classList.remove("active"); });
-      btn.classList.add("active");
-      state.filters.category = btn.dataset.cat;
-      state.page = 1;
-      applyFilters();
+      setCategory(btn.dataset.cat);
     });
+
+    // Selecteur de type de produit (mobile) : memes categories que les puces
+    var cs = $("#categorySelect");
+    if (cs) {
+      cs.innerHTML = CATEGORIES.map(function (c) {
+        return '<option value="' + esc(c) + '">' + esc(c === "Tous" ? "Tous les produits" : c) + "</option>";
+      }).join("");
+      cs.addEventListener("change", function () { setCategory(cs.value); });
+    }
 
     // Marques
     var brands = Array.from(new Set(state.products.map(function (p) { return p.brand; }))).sort();
@@ -170,12 +175,23 @@
 
   function debounce(fn, ms) { var t; return function () { var a = arguments, c = this; clearTimeout(t); t = setTimeout(function () { fn.apply(c, a); }, ms); }; }
 
+  /* Change de categorie et synchronise puces + dropdown. */
+  function setCategory(cat) {
+    state.filters.category = cat;
+    state.page = 1;
+    $$(".filter-chip").forEach(function (b) { b.classList.toggle("active", b.dataset.cat === cat); });
+    var cs = $("#categorySelect");
+    if (cs && cs.value !== cat) cs.value = cat;
+    applyFilters();
+  }
+
   function resetFilters() {
     state.filters = { category: "Tous", search: "", brand: "", color: "", gender: "", sort: "popularity", refs: null };
     state.page = 1;
     $("#searchInput").value = "";
     $("#brandFilter").value = ""; $("#colorFilter").value = ""; $("#genderFilter").value = ""; $("#sortSelect").value = "popularity";
     $$(".filter-chip").forEach(function (b) { b.classList.toggle("active", b.dataset.cat === "Tous"); });
+    var cs = $("#categorySelect"); if (cs) cs.value = "Tous";
     updateEcurieBanner(null);
     applyFilters();
   }
@@ -671,6 +687,7 @@
   function updateRequestCount() {
     var n = state.request.length;
     $("#requestCount").textContent = n;
+    var m = $("#mobileRequestCount"); if (m) m.textContent = n;
   }
 
   function lineQty(item) { return Object.keys(item.sizes).reduce(function (s, k) { return s + item.sizes[k]; }, 0); }
@@ -902,6 +919,34 @@
     openModal("summary");
   }
 
+  /* ============================ NAV MOBILE ============================ */
+  function openMobileNav() {
+    var nav = $("#mobileNav"), tog = $("#navToggle");
+    if (!nav) return;
+    nav.classList.add("open"); nav.setAttribute("aria-hidden", "false");
+    if (tog) tog.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+  }
+  function closeMobileNav() {
+    var nav = $("#mobileNav"), tog = $("#navToggle");
+    if (!nav || !nav.classList.contains("open")) return;
+    nav.classList.remove("open"); nav.setAttribute("aria-hidden", "true");
+    if (tog) tog.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+  }
+  function initMobileNav() {
+    var tog = $("#navToggle");
+    if (tog) tog.addEventListener("click", function () {
+      var nav = $("#mobileNav");
+      if (nav && nav.classList.contains("open")) closeMobileNav(); else openMobileNav();
+    });
+    $$("[data-nav-close]").forEach(function (el) {
+      el.addEventListener("click", closeMobileNav);
+    });
+    var mrb = $("#mobileRequestBtn");
+    if (mrb) mrb.addEventListener("click", function () { closeMobileNav(); renderRequest(); openModal("request"); });
+  }
+
   /* ============================ MODALES ============================ */
   var openName = null;
   function openModal(name) {
@@ -921,8 +966,10 @@
       el.addEventListener("click", function () { closeModal(el.dataset.close); });
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") { ["config", "request", "form", "summary"].forEach(closeModal); }
+      if (e.key === "Escape") { ["config", "request", "form", "summary"].forEach(closeModal); closeMobileNav(); }
     });
+
+    initMobileNav();
 
     $("#openRequestBtn").addEventListener("click", function () { renderRequest(); openModal("request"); });
     $("#cfgPrev").addEventListener("click", prevStep);
@@ -985,6 +1032,7 @@
     $("#searchInput").value = "";
     $("#brandFilter").value = ""; $("#colorFilter").value = ""; $("#genderFilter").value = ""; $("#sortSelect").value = "popularity";
     $$(".filter-chip").forEach(function (b) { b.classList.toggle("active", b.dataset.cat === "Tous"); });
+    var cs = $("#categorySelect"); if (cs) cs.value = "Tous";
     updateEcurieBanner(e.name + " - " + e.place);
     applyFilters();
     var cat = document.getElementById("catalogue");
